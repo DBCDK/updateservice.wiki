@@ -8,13 +8,15 @@ Web service for validating and committing bibliographic records to the original 
 | 2.0     | https://updatestaging.addi.dk/UpdateService/2.0 | staging     | https://updatestaging.addi.dk/UpdateService/2.0?wsdl |
 | 2.0     | http://oss-services.dbc.dk/UpdateService/2.0    | test        | http://oss-services.dbc.dk/UpdateService/2.0?wsdl    |
 
-Authentication:
+### Authentication
 
 The service requester must be identified using their netpunkt-login. The purpose of the authentication is to ensure that a record can only be updated on behalf of the library that the record belongs to.
-Template/schema documentation:
+
+### Template/schema documentation
 
 http://www.danbib.dk/fbs#skabelon (in Danish)
-Service operations:
+
+### Service operations
 
 The service has two operations: updateRecord and getSchemas.
 updateRecord can be used to commit a record to the repository. The record is validated against the schema specified with the parameter schemaName. A schema represents a specific type of material (eg. book, movie, audio book). Available schema names can be retrieved using the getSchemas-operation.
