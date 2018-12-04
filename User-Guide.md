@@ -22,3 +22,22 @@ The service has two operations: updateRecord and getSchemas.
 updateRecord can be used to commit a record to the repository. The record is validated against the schema specified with the parameter schemaName. A schema represents a specific type of material (eg. book, movie, audio book). Available schema names can be retrieved using the getSchemas-operation.
 If the parameter option is set to validate_only, the record is validated but not actually committed to the repository. 
 updateRecord-parameters:
+
+<< Lots of tables >>
+
+### Request examples
+#### getSchema request:
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cat="http://oss.dbc.dk/ns/catalogingUpdate">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <cat:getSchemas>
+         <cat:getSchemasRequest>
+            <cat:authentication>
+               <cat:groupIdAut>...</cat:groupIdAut>
+               <cat:passwordAut>...</cat:passwordAut>
+               <cat:userIdAut>...</cat:userIdAut>
+            </cat:authentication>
+         </cat:getSchemasRequest>
+      </cat:getSchemas>
+   </soapenv:Body>
+</soapenv:Envelope>
