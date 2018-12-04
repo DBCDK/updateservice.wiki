@@ -28,17 +28,17 @@ updateRecord-parameters:
 ### Request examples
 #### getSchema request:
 
-> <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cat="http://oss.dbc.dk/ns/catalogingUpdate">
->    <soapenv:Header/>
->    <soapenv:Body>
->       <cat:getSchemas>
->          <cat:getSchemasRequest>
->             <cat:authentication>
->                <cat:groupIdAut>...</cat:groupIdAut>
->                <cat:passwordAut>...</cat:passwordAut>
->                <cat:userIdAut>...</cat:userIdAut>
->             </cat:authentication>
->          </cat:getSchemasRequest>
->       </cat:getSchemas>
->    </soapenv:Body>
-> </soapenv:Envelope>
+` <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cat="http://oss.dbc.dk/ns/catalogingUpdate">`
+    `<soapenv:Header/>`
+    `<soapenv:Body>`
+       `<cat:getSchemas>`
+          `<cat:getSchemasRequest>`
+             `<cat:authentication>`
+                `<cat:groupIdAut>...</cat:groupIdAut>`
+                `<cat:passwordAut>...</cat:passwordAut>`
+                `<cat:userIdAut>...</cat:userIdAut>`
+             `</cat:authentication>`
+          `</cat:getSchemasRequest>`
+       `</cat:getSchemas>`
+    `</soapenv:Body>`
+ `</soapenv:Envelope>`
