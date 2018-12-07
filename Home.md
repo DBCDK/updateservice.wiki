@@ -96,11 +96,8 @@ _**getSchemasResponse-parameters:**_
 
 ### Request examples
 #### getSchema request:
-`
-sdfgdfg
-              dfhfghfgh
 
-`
+```xml
  <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cat="http://oss.dbc.dk/ns/catalogingUpdate">
     <soapenv:Header/>
     <soapenv:Body>
@@ -115,6 +112,7 @@ sdfgdfg
        </cat:getSchemas>
     </soapenv:Body>
  </soapenv:Envelope>
+```
 
 #### updateRecord request:
 
