@@ -22,6 +22,7 @@ The service has two operations: updateRecord and getSchemas.
 updateRecord can be used to commit a record to the repository. The record is validated against the schema specified with the parameter schemaName. A schema represents a specific type of material (eg. book, movie, audio book). Available schema names can be retrieved using the getSchemas-operation.
 If the parameter option is set to validate_only, the record is validated but not actually committed to the repository. 
 _**updateRecord-parameters:**_
+
 | Parameter           | Required | Repeatable | Sub element of | Description |
 |---------------------|----------|------------|----------------|-------------|
 | UpdateRecordRequest | yes      | no         | updateRecord   |             |
@@ -41,6 +42,7 @@ _**updateRecord-parameters:**_
 | doubleRecordKey|no|no|UpdateRecordRequest|Unique id to track handling of forced update of possible double records. Version 2.0 or newer.|
 
 _**updateRecordResponse-parameters (pre version 2.0):**_
+
 | Parameter           | Required | Repeatable | Sub element of | Description |
 |---------------------|----------|------------|----------------|-------------|
 |updateRecordResult|yes|no|updateRecordResponse|| 
