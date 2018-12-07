@@ -23,7 +23,23 @@ updateRecord can be used to commit a record to the repository. The record is val
 If the parameter option is set to validate_only, the record is validated but not actually committed to the repository. 
 updateRecord-parameters:
 
-<< Lots of tables >>
+|Parameter|Must be present|Repeatable|Sub element of|Description|
+|---------------------------------------------------------------|
+|UpdateRecordRequest|yes|no|updateRecord||
+|authentication|yes|no|UpdateRecordRequest||
+|groupIdAut|yes|no|authentication|Identifier of the service requester (most often a library number)|
+|passwordAut|yes|no|authentication|Service requester's password|
+|userIdAut|yes|no|authentication|Service requester's user name|
+|schemaName|yes|no|UpdateRecordRequest|Name of the schema that the record is validated against. Possible values are retrieved using the getSchemas-operation.|
+|bibliographicRecord|yes|no|UpdateRecordRequest|The record that is to be validated or updated|
+|recordSchema|yes|no|bibliographicRecord|Record format (eg. info:lc/xmlns/marcxchange-v1 for marcXchange records)|
+|recordPacking|yes|no|bibliographicRecord|Packing format (eg. XML)|
+|recordData|yes|no|bibliographicRecord|The actual record|
+|extraRecordData|no|no|bibliographicRecord|Additional data for the record|
+|options|no|no|UpdateRecordRequest|Unique ID to track this request|
+|option|yes|yes|options|Possible values: validate_only|
+|trackingId|no|no|UpdateRecordRequest|Unique ID to track this request|
+|doubleRecordKey|no|no|UpdateRecordRequest|Unique id to track handling of forced update of possible double records. Version 2.0 or newer.|
 
 ### Request examples
 #### getSchema request:
