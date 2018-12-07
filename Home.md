@@ -96,7 +96,11 @@ _**getSchemasResponse-parameters:**_
 
 ### Request examples
 #### getSchema request:
+`
+sdfgdfg
+              dfhfghfgh
 
+`
  <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cat="http://oss.dbc.dk/ns/catalogingUpdate">
     <soapenv:Header/>
     <soapenv:Body>
