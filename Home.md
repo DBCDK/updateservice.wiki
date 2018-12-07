@@ -117,6 +117,8 @@ _**getSchemasResponse-parameters:**_
 #### updateRecord request:
 
 Example of a request that validates a record against the schema "bog".
+
+```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cat="http://oss.dbc.dk/ns/catalogingUpdate">
    <soapenv:Header/>
    <soapenv:Body>
@@ -233,3 +235,4 @@ Example of a request that validates a record against the schema "bog".
       </cat:updateRecord>
    </soapenv:Body>
 </soapenv:Envelope>
+```
