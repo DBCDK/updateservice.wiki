@@ -21,8 +21,7 @@ http://www.danbib.dk/fbs#skabelon (in Danish)
 The service has two operations: updateRecord and getSchemas.
 updateRecord can be used to commit a record to the repository. The record is validated against the schema specified with the parameter schemaName. A schema represents a specific type of material (eg. book, movie, audio book). Available schema names can be retrieved using the getSchemas-operation.
 If the parameter option is set to validate_only, the record is validated but not actually committed to the repository. 
-updateRecord-parameters:
-
+_**updateRecord-parameters:**_
 | Parameter           | Required | Repeatable | Sub element of | Description |
 |---------------------|----------|------------|----------------|-------------|
 | UpdateRecordRequest | yes      | no         | updateRecord   |             |
@@ -40,6 +39,20 @@ updateRecord-parameters:
 | option|yes|yes|options|Possible values: validate_only|
 | trackingId|no|no|UpdateRecordRequest|Unique ID to track this request|
 | doubleRecordKey|no|no|UpdateRecordRequest|Unique id to track handling of forced update of possible double records. Version 2.0 or newer.|
+
+_**updateRecordResponse-parameters (pre version 2.0):**_
+| Parameter           | Required | Repeatable | Sub element of | Description |
+|---------------------|----------|------------|----------------|-------------|
+|updateRecordResult|yes|no|updateRecordResponse|| 
+|updateStatus|if error is not present|no|updateRecordResult|Status for the update. Possible values: ok, validate_only, validation_error, failed_invalid_agency, failed_invalid_schema, failed_invalid_option, failed_update_internal_error, failed_internal_error|
+|validateInstance|no|no|updateRecordResult|Elaboration if there is a problem with the validation.|
+|validateEntry|yes|yes|validateInstance|Entry for each validation problem|
+|warningOrError|yes|no|validateEntry|Possible values: warning, error|
+|urlForDocumentation|no|no|validateEntry|Reference to description of the relevant field in the cataloging format|
+|ordinalPositionOfField|no|no|validateEntry|Reference to position of the field in the given record that causes the problem|
+|ordinalPositionOfSubField|no|no|validateEntry|Reference to position of the sub field in the given record that causes the problem|
+|message|no|no|validateEntry|Further description of problem|
+|error||if updateStatus is not present|no|updateRecordResult|Possible value: authentication_error|
 
 ### Request examples
 #### getSchema request:
