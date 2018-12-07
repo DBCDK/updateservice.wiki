@@ -71,6 +71,29 @@ _**updateRecordResponse-parameters (version 2.0 and newer):**_
 |params|no|no|entry| |
 |param|no|yes|params| |
 
+**_getSchemas-parameters:_**
+
+| Parameter           | Required | Repeatable | Sub element of | Description |
+|---------------------|----------|------------|----------------|-------------|
+|getSchemasRequest|yes|no|getSchema| |
+|authentication|yes|no|getSchemaRequest| |
+|groupIdAut|yes|no|authentication|Identifier of the service requester(most often a library number)|
+|passwordAut|yes|no|authentication|Service requester's password|
+|userIdAut|yes|no|authentication|Service requester's user name|
+|trackingId|no|no|getSchemaRequest|Unique ID to track this request|
+ 
+_**getSchemasResponse-parameters:**_
+
+| Parameter           | Required | Repeatable | Sub element of | Description |
+|---------------------|----------|------------|----------------|-------------|
+|getSchemasResult|yes|no|getSchemasResponse|Available schemas|
+|schema|no|yes|getSchemasResult|Information about each schema|
+|schemaName|yes|no|schema|Name of schema|
+|schemaInfo|no|no|schema|Additional information about schema|
+|schemasStatus|if error is not present|no|getSchemasResult|Possible values: ok, failed_internal_error|
+|error|if schemaStatus is not present|no|getSchemasResult|Possible value: authentication_error|
+
+
 ### Request examples
 #### getSchema request:
 
