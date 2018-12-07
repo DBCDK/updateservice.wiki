@@ -21,6 +21,7 @@ http://www.danbib.dk/fbs#skabelon (in Danish)
 The service has two operations: updateRecord and getSchemas.
 updateRecord can be used to commit a record to the repository. The record is validated against the schema specified with the parameter schemaName. A schema represents a specific type of material (eg. book, movie, audio book). Available schema names can be retrieved using the getSchemas-operation.
 If the parameter option is set to validate_only, the record is validated but not actually committed to the repository. 
+
 _**updateRecord-parameters:**_
 
 | Parameter           | Required | Repeatable | Sub element of | Description |
