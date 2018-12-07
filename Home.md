@@ -57,6 +57,20 @@ _**updateRecordResponse-parameters (pre version 2.0):**_
 |message|no|no|validateEntry|Further description of problem|
 |error||if updateStatus is not present|no|updateRecordResult|Possible value: authentication_error|
 
+_**updateRecordResponse-parameters (version 2.0 and newer):**_
+
+| Parameter           | Required | Repeatable | Sub element of | Description |
+|---------------------|----------|------------|----------------|-------------|
+|updateRecordResult|yes|no|updateRecordResponse| |
+|updateStatus|if error is not present|no|updateRecordResult|Status for the update. Possible values: ok, validate_only, validation_error, failed_invalid_agency, failed_invalid_schema, failed_invalid_option, failed_update_internal_error, failed_internal_error|
+|doubleRecordKey|no|no|updateRecordResult|Unique id to track handling of forced update of possible double records|
+|messages|no|no|updateRecordResult| |
+|entry|no|yes|messages| |
+|type|yes|no|entry| |
+|code|no|no|entry| |
+|params|no|no|entry| |
+|param|no|yes|params| |
+
 ### Request examples
 #### getSchema request:
 
