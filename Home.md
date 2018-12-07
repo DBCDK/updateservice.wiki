@@ -2,7 +2,7 @@ Web service for validating and committing bibliographic records to the original 
 
 ### Versions
 
-| Version | Endpoint                                        | Environment | WSDL                                                 |
+| Version | Endpoint                                        | Environment | WSDL                                           |
 |---------|-------------------------------------------------|-------------|------------------------------------------------------|
 | 2.0     | https://update.addi.dk/UpdateService/2.0        | production  | https://update.addi.dk/UpdateService/2.0?wsdl        |
 | 2.0     | https://updatestaging.addi.dk/UpdateService/2.0 | staging     | https://updatestaging.addi.dk/UpdateService/2.0?wsdl |
@@ -23,8 +23,9 @@ updateRecord can be used to commit a record to the repository. The record is val
 If the parameter option is set to validate_only, the record is validated but not actually committed to the repository. 
 updateRecord-parameters:
 
-|Parameter|Must be present|Repeatable|Sub element of|Description|
-|---------------------------------------------------------------|
+|Parameter  |Must be present |Repeatable |Sub element of |Description                     |
+|                                                                                         |
+|-----------|----------------|-----------|---------------|--------------------------------|
 |UpdateRecordRequest|yes|no|updateRecord||
 |authentication|yes|no|UpdateRecordRequest||
 |groupIdAut|yes|no|authentication|Identifier of the service requester (most often a library number)|
