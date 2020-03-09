@@ -4,7 +4,6 @@ Web service for retrieving a template and an unique identification number (FAUST
 
 | Endpoint                                        | Environment | WSDL                                           |
 |-------------------------------------------------|-------------|------------------------------------------------------|
-
 | https://build.addi.dk/CatalogingBuildServices/OpenBuild | Production | https://build.addi.dk/CatalogingBuildServices/OpenBuild?wsdl |
 | https://buildstaging.addi.dk/CatalogingBuildServices/OpenBuild | Staging | https://buildstaging.addi.dk/CatalogingBuildServices/OpenBuild?wsdl |
 | https://oss-services.dbc.dk/CatalogingBuildServices/OpenBuild | Test | https://oss-services.dbc.dk/CatalogingBuildServices/OpenBuild?wsdl |
