@@ -42,124 +42,21 @@ _**build-parameters:**_
 | trackingId|no|no|buildRequest|Unique ID to track this request|
 
 
-
-buildResponse-parameters:
-
-Parameter:
-	
-
-Always present:
-	
-
-Repeatable:
-	
-
-Sub element of:
-	
-
-Description:
-
-buildResult
-	
-
-yes
-	
-
-no
-	
-
-buildResponse
-	
-
+_**buildResponse-parameters:**_
+| Parameter           | Required | Repeatable | Sub element of | Description |
+|---------------------|----------|------------|----------------|-------------|
+| buildResult|yes|no|buildResponse||	
+| buildStatus|yes|no|buildResult|Status for the build. Possible values: ok, failed_invalid_schema, failed_invalid_record_schema, failed_invalid_record_packing, failed_update_internal_error, failed_internal_error|
+| bibliographicRecord|no|no|buildRequest|Information about the bibliographic record or template returned by the service, including the actual record or template|
+| recordSchema|yes|no|bibliographicRecord|Bibliographic format (eg. info:lc/xmlns/marcxchange-v1 for marcXchange records)|
+| recordPacking|yes|no|bibliographicRecord|Packing format (eg. xml)|
+| recordData|yes|no|bibliographicRecord|The bibliographic record, or the template for the bibliographic record, as created by the service, including the unique identifier (FAUST-number)|
+| extraRecordData|no|no|bibliographicRecord|Additional data for the bibliographic record|
  
-
-buildStatus
-	
-
-yes
-	
-
-no
-	
-
-buildResult
-	
-
-Status for the build. Possible values: ok, failed_invalid_schema, failed_invalid_record_schema, failed_invalid_record_packing, failed_update_internal_error, failed_internal_error
-
-bibliographicRecord
-	
-
-no
-	
-
-no
-	
-
-buildRequest
-	
-
-Information about the bibliographic record or template returned by the service, including the actual record or template
-
-recordSchema
-	
-
-yes
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-Bibliographic format (eg. info:lc/xmlns/marcxchange-v1 for marcXchange records)
-
-recordPacking
-	
-
-yes
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-Packing format (eg. xml)
-
-recordData
-	
-
-yes
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-The bibliographic record, or the template for the bibliographic record, as created by the service, including the unique identifier (FAUST-number)
-
-extraRecordData
-	
-
-no
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-Additional data for the bibliographic record
- 
-build sample request:
+### Request examples
 
 Retrieves an identification number and marcXchange template for a bibliographic record describing a book.
+```xml
 <soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cat="http://oss.dbc.dk/ns/catalogingBuild">
    <soapenv:Header/>
    <soapenv:Body>
@@ -175,3 +72,4 @@ Retrieves an identification number and marcXchange template for a bibliographic 
       </cat:build>
    </soapenv:Body>
 </soapenv:Envelope>
+```
