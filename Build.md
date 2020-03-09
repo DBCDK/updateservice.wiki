@@ -26,133 +26,21 @@ The only record schema currently supported is marcXchange v1.0, while xml is the
 
 Available schema names can be retrieved using the getSchemas-operation of the update-web service. Each schema represents a different type of material (eg. a book, recorded music, film etc.)
 
-build-parameters:
 
-Parameter:
-	
+_**build-parameters:**_
 
-Must be present:
-	
 
-Repeatable:
-	
+| Parameter           | Required | Repeatable | Sub element of | Description |
+| buildRequest |yes|no|build||
+|schemaName|yes|no|buildRequest|Name of build schema based on material type (eg. bog, musik, film etc.). Available schema names can be retrieved using the getSchemas-operation of the update-web service|
+|bibliographicRecord|yes|no|buildRequest|Information about the bibliographic record or template|
+|recordSchema|yes|no|bibliographicRecord|Bibliographic format (eg. info:lc/xmlns/marcxchange-v1 for marcXchange records)|
+|recordPacking|yes|no|bibliographicRecord|Packing format (eg. xml)|
+|recordData|yes|no|bibliographicRecord|The actual bibliographic record. May be empty.
+|extraRecordData|no|no|bibliographicRecord|Additional data for the bibliographic record|
+|trackingId|no|no|buildRequest|Unique ID to track this request|
 
-Sub element of:
-	
 
-Description:
-
-buildRequest
-	
-
-yes
-	
-
-no
-	
-
-build
-	
-
- 
-
-schemaName
-	
-
-yes
-	
-
-no
-	
-
-buildRequest
-	
-
-Name of build schema based on material type (eg. bog, musik, film etc.). Available schema names can be retrieved using the getSchemas-operation of the update-web service
-
-bibliographicRecord
-	
-
-yes
-	
-
-no
-	
-
-buildRequest
-	
-
-Information about the bibliographic record or template
-
-recordSchema
-	
-
-yes
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-Bibliographic format (eg. info:lc/xmlns/marcxchange-v1 for marcXchange records)
-
-recordPacking
-	
-
-yes
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-Packing format (eg. xml)
-
-recordData
-	
-
-yes
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-The actual bibliographic record. May be empty.
-
-extraRecordData
-	
-
-no
-	
-
-no
-	
-
-bibliographicRecord
-	
-
-Additional data for the bibliographic record
-
-trackingId
-	
-
-no
-	
-
-no
-	
-
-buildRequest
-	
-
-Unique ID to track this request
 
 buildResponse-parameters:
 
