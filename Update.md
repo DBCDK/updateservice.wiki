@@ -6,7 +6,7 @@ Web service for validating and committing bibliographic records to the original 
 |---------|-------------------------------------------------|-------------|------------------------------------------------------|
 | 2.0     | https://update.addi.dk/UpdateService/2.0        | production  | https://update.addi.dk/UpdateService/2.0?wsdl        |
 | 2.0     | https://updatestaging.addi.dk/UpdateService/2.0 | staging     | https://updatestaging.addi.dk/UpdateService/2.0?wsdl |
-| 2.0     | http://oss-services.dbc.dk/UpdateService/2.0    | test        | http://oss-services.dbc.dk/UpdateService/2.0?wsdl    |
+| 2.0     | https://update.test.addi.dk/UpdateService/2.0    | test        | https://update.test.addi.dk/UpdateService/2.0?wsdl    |
 
 ### Authentication
 
